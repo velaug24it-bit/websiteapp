@@ -10,5 +10,8 @@
     "build:frontend": "npm run build --prefix frontend"
   },
   "author": "velaug24it-bit",
-  "license": "ISC"
+  "license": "ISC",
+  "dependencies": {
+    "firebase": "^12.19.0"
+  }
 }
